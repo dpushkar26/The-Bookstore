@@ -1,0 +1,16 @@
+MVC architecture
+
+
+index.js
+// app.post("/create", (req, res) => {
+//   const { name, email, pass } = req.body;
+//   res.json({ name, email, pass });
+//   res.send("This is the post request");
+// });
+
+// app.get("/about", (req, res) => {
+//   res.send("This is about page");
+// });
+// app.get("/random.text", (req, res) => {
+//   res.send("random.text");
+// });
