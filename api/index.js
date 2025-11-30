@@ -18,7 +18,7 @@ connectDB()
 const port = 3000;
 
 app.get("/", (req, res) => {
-  res.send("<h1>Bookstore is running!!!</h1>");
+  res.send("<h1>Hello from Express</h1>");
   
 });
 
